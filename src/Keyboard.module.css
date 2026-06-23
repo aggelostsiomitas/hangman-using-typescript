@@ -1,0 +1,30 @@
+/*button*/
+.btn{
+    /*settingsa for the square around the letters*/
+    width:100%;
+    border:3px solid black ;
+    background:none;
+    aspect-ratio:1/1;
+
+    /*settingsa for the letters*/
+    font-size:2.5rem;
+    text-transform: uppercase;
+    padding:.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    color:black;
+}
+
+/*settings for the press of the selection of the buttons*/
+.btn.active{
+    background-color:hsl(200,100%,50%);
+    color:white;
+}
+.btn.inactive{
+    opacity:.3;
+}
+/*the hover and the focus will work only when the button is not disabled*/
+.btn:hover:not(:disabled),
+.btn:focus:not(:disabled){
+    background-color:hsl(200,100%,75%);
+}
